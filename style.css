@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: brown;
+    line-height: 1.6;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+
+nav {
+    background-color: black ;
+    text-align: center;
+    padding: 13px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+.hero {
+    background-color: greenyellow;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    color: greenyellow;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 22px;
+}
+
+.button {
+    display: inline-block;
+    background-color: blueviolet;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: black;
+}
+
+
+.content {
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 30px 25px;
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.content h2 {
+    color: whitesmoke;
+    margin-bottom: 15px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.card {
+    background-color:floralwhite;
+    padding: 22px;
+    border-radius: 7px;
+    width: 260px;
+}
+
+.card h3 {
+    color: blue;
+    margin-bottom: 8px;
+}
+
+
+footer {
+    background-color: #18334e;
+    color: white;
+    text-align: center;
+    padding: 17px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .content {
+        margin: 18px 12px;
+    }
+}
